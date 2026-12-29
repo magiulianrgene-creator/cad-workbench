@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.dxf binary linguist-generated=true
+*.step binary linguist-generated=true
+*.png binary
+*.svg text eol=lf linguist-generated=true

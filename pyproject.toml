@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad-workbench"
+version = "0.1.0"
+description = "Generate drilled plates, preview DXF files and check bills of materials and STEP assemblies."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["cad", "dxf", "step", "cadquery", "bom"]
+dependencies = [
+    "ezdxf>=1.4.5,<2",
+    "Pillow>=11",
+    "shapely>=2.1,<3",
+]
+
+[project.optional-dependencies]
+step = ["cadquery>=2.8,<2.9"]
+
+[project.scripts]
+cad-workbench = "cad_workbench.__main__:main"
+
+[tool.setuptools]
+packages = ["cad_workbench"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

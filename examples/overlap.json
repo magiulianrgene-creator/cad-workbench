@@ -1,0 +1,7 @@
+{
+  "units": "mm",
+  "parts": [
+    {"id": "lower", "file": "plate.step", "xyz": [0, 0, 0]},
+    {"id": "upper", "file": "plate.step", "xyz": [0, 0, 11]}
+  ]
+}

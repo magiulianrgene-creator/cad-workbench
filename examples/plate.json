@@ -1,0 +1,40 @@
+{
+  "units": "mm",
+  "width": 160,
+  "height": 90,
+  "thickness": 12,
+  "origin": [
+    40,
+    20
+  ],
+  "layer": "0",
+  "min_edge_clearance": 5,
+  "min_hole_clearance": 8,
+  "holes": [
+    {
+      "x": 15,
+      "y": 15,
+      "diameter": 8
+    },
+    {
+      "x": 145,
+      "y": 15,
+      "diameter": 8
+    },
+    {
+      "x": 145,
+      "y": 75,
+      "diameter": 8
+    },
+    {
+      "x": 15,
+      "y": 75,
+      "diameter": 8
+    },
+    {
+      "x": 80,
+      "y": 45,
+      "diameter": 20
+    }
+  ]
+}
